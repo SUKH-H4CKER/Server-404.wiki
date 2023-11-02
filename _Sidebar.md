@@ -1,4 +1,4 @@
-__**### # You the owner will not be responsible if you misuse it**__
+## You the owner will not be responsible if you misuse it
 
 ### For moee information join my telegram grouop
 
